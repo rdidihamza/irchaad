@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="إرشاد للدراسة في الخارج. قارن الوجهات الجامعية في أوروبا وتعرّف على خطوات القبول والتأشيرة والسكن.">
+  <title>إرشاد | الدراسة في الخارج</title>
+  <link rel="icon" href="assets/irchaad-favicon.png">
+  <link rel="preload" href="assets/font-7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/editorial/paris.jpg" as="image">
+  <link rel="stylesheet" href="styles.css?v=19">
+  <script src="script.js?v=18" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Irchaad &amp; Beyond Consulting، الصفحة الرئيسية"><img src="assets/irchaad-navbar.png" width="864" height="288" alt="Irchaad &amp; Beyond Consulting"></a>
+    <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="القائمة">☰</button>
+    <nav id="navigation" class="navigation" aria-label="التنقل الرئيسي">
+      <a class="current" href="#home" aria-current="location">الصفحة الرئيسية</a>
+      <a href="#services">الخدمات</a>
+      <a href="#destinations">الوجهات</a>
+      <a href="#universities">الجامعات</a>
+      <a href="#event">الاستشارات</a>
+      <a href="#admissions">دليل الطالب</a>
+      <a href="#reviews">أدلة الطلاب</a>
+      <a href="#about">نبذة عنا</a>
+    </nav>
+    <div class="header-tools" dir="ltr">
+      <button type="button" class="header-search icon-link" data-search aria-label="البحث"><span class="magnifier" aria-hidden="true"></span></button>
+      <button type="button" class="english" data-english>نبذة بالإنجليزية</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <video class="hero-video" id="hero-video" data-src="assets/hero-background.mp4" muted autoplay loop playsinline preload="none" aria-hidden="true"></video>
+      <div class="hero-inner">
+        <h1 id="hero-title">ابدأ رحلة الدراسة في <span>الخارج مع إرشاد</span></h1>
+        <p>إرشاد مخصص لمسيرتك التعليمية الدولية. نساعدك على العثور على الجامعة المناسبة ونرشدك في كل خطوة على طول الطريق.</p>
+        <div class="actions">
+          <a class="button button-yellow" href="#apply">خطّط لدراستك</a>
+          <a class="button button-outline" href="#destinations">استكشف الوجهات</a>
+        </div>
+      </div>
+      <button class="hero-video-toggle" type="button" aria-label="إيقاف فيديو الخلفية مؤقتًا" aria-controls="hero-video" aria-pressed="true" hidden><span aria-hidden="true"></span></button>
+    </section>
+
+    <section class="apply" id="apply">
+      <div class="container apply-grid">
+        <div class="apply-copy" data-reveal>
+          <p class="eyebrow">المغرب · أوروبا · الدراسة بالخارج</p>
+          <h2>تبدأ دراستك الجامعية في الخارج بـ<span>النصيحة الصحيحة.</span></h2>
+          <p>نساعد الطلاب على مقارنة الجامعات والبرامج في أوروبا، ونرافقهم من إعداد قائمة الاختيارات إلى الاستعداد للسفر.</p>
+          <div class="actions">
+            <a class="button button-yellow" href="#study-form">اعرف خياراتك</a>
+            <a class="button button-outline" href="#admissions">راجع شروط القبول</a>
+          </div>
+        </div>
+        <form class="study-form" id="study-form" aria-labelledby="study-form-heading" data-reveal>
+          <div class="form-heading">
+            <h2 id="study-form-heading">خطّط لدراستك في أوروبا</h2>
+            <p>اختر وجهتك ومستواك الدراسي لعرض الخطوات التالية.</p>
+          </div>
+          <div class="form-fields">
+            <div class="form-field">
+              <label for="country">الوجهة <span aria-hidden="true">*</span></label>
+              <div class="form-select">
+                <select id="country" name="country" required>
+                  <option value="" disabled selected>اختر الوجهة</option>
+                  <option>إيطاليا</option><option>إسبانيا</option><option>المجر</option><option>رومانيا</option><option>أيرلندا</option><option>مالطا</option><option>ليتوانيا</option><option>لم أحدد بعد</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="level">المستوى الدراسي <span aria-hidden="true">*</span></label>
+              <div class="form-select">
+                <select id="level" name="level" required>
+                  <option value="" disabled selected>اختر المستوى</option>
+                  <option value="البرنامج التأسيسي / المسار التحضيري">المسار التحضيري</option><option>البكالوريوس</option><option>الماجستير</option><option>برنامج لغة</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <button class="button button-yellow" type="submit" disabled>اعرض ملخص خطتي الدراسية <span aria-hidden="true">←</span></button>
+          <p class="form-note">تُعرض اختياراتك على جهازك فقط.</p>
+          <noscript><p><a class="admission-link" href="#admissions">افتح دليل القبول</a> مباشرةً عند إيقاف JavaScript.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-header" data-reveal>
+          <div>
+            <p class="services-kicker">ست خدمات</p>
+            <h2 id="services-heading">خدمات إرشاد للدراسة في الخارج</h2>
+          </div>
+          <a class="button button-yellow" href="#apply">خطّط لدراستك <span aria-hidden="true">←</span></a>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+        <noscript><p>القبول الجامعي، المنح، التأشيرة، التحضير لاختبارات اللغة، السكن، والاستعداد للسفر.</p></noscript>
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">اختر مسارك</p><h2>وجهات الدراسة في أوروبا</h2><hr class="section-rule">
+          <p>استكشف المدن الجامعية والبرامج الأكاديمية في أوروبا وابدأ التخطيط لرحلتك الدراسية.</p>
+        </div>
+        <div class="destination-grid" id="destination-grid"></div>
+        <noscript><p><a class="admission-link" href="#admissions">استعرض الوجهات وروابط القبول</a>.</p></noscript>
+      </div>
+    </section>
+
+    <div class="overview">
+      <section class="container about" id="about">
+        <div class="about-copy" data-reveal>
+          <h2>نبذة عن إرشاد<span>للدراسة في الخارج</span></h2>
+          <hr class="section-rule">
+          <p>إرشاد للاستشارات التعليمية يساعد الطلاب على التخطيط للدراسة في أوروبا. نقارن الوجهات والجامعات، ونوضح شروط القبول والمستندات المطلوبة، ونساعدك على تنظيم خطواتك من اختيار التخصص إلى التحضير للسفر.</p>
+          <a class="button button-teal button-small" href="#services">اكتشف خدماتنا</a>
+        </div>
+        <div class="stats" data-reveal>
+          <div><span class="stat-icon" aria-hidden="true">♙</span><strong>7</strong><p>وجهات دراسية</p></div>
+          <div><span class="stat-icon" aria-hidden="true">★</span><strong>4</strong><p>مراحل في رحلة الطالب</p></div>
+          <div><span class="stat-icon" aria-hidden="true">◉</span><strong>7</strong><p>أدلة قبول رسمية</p></div>
+          <div><span class="stat-icon" aria-hidden="true">▤</span><strong>6</strong><p>خدمات استشارية</p></div>
+        </div>
+      </section>
+
+    </div>
+
+    <section class="student-guides" id="reviews" aria-labelledby="guides-heading">
+      <div class="container">
+        <div class="section-heading" data-reveal><h2 id="guides-heading">أدلة التخطيط للدراسة في أوروبا</h2></div>
+        <ul class="guide-list" role="list">
+          <li data-reveal><h3>اختيار الوجهة والجامعة</h3><p>ابدأ بالبلد والتخصص ولغة التدريس، ثم قارن خياراتك.</p><a href="#destinations">قارن الوجهات <span aria-hidden="true">←</span></a></li>
+          <li data-reveal><h3>متطلبات القبول</h3><p>راجع الوثائق والمواعيد على الموقع الرسمي للجامعة قبل تجهيز ملفك.</p><a href="#admissions">افتح دليل القبول <span aria-hidden="true">←</span></a></li>
+          <li data-reveal><h3>من التقديم إلى السفر</h3><p>رتّب خطواتك من إعداد الملف إلى التخطيط للتأشيرة والسكن.</p><a href="#process">راجع خطوات التقديم <span aria-hidden="true">←</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="admissions" id="admissions" aria-labelledby="admissions-heading">
+      <div class="container">
+        <p class="eyebrow">المصادر الرسمية</p>
+        <h2 id="admissions-heading">دليل القبول الجامعي في أوروبا</h2>
+        <p class="admissions-intro">هذه أمثلة على جامعات يمكنك البحث فيها. راجع شروط برنامجك ومواعيده على موقع الجامعة قبل التقديم.</p>
+        <p class="admissions-scroll-hint"><span aria-hidden="true">↔</span> مرّر أفقيًا لعرض جميع الأعمدة</p>
+        <div class="table-scroll" role="region" aria-label="روابط القبول الجامعي حسب الوجهة" tabindex="0" data-reveal>
+          <table class="admissions-table">
+            <thead><tr><th scope="col">الوجهة</th><th scope="col">مثال على جامعة</th><th scope="col">المصدر الرسمي</th></tr></thead>
+            <tbody>
+              <tr id="admission-italy"><th scope="row"><span class="destination-flag" aria-hidden="true">🇮🇹</span>إيطاليا</th><td>جامعة سابينزا في روما</td><td><a class="admission-link" data-admission-country="إيطاليا" href="https://www.uniroma1.it/en/en/admissions">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة سابينزا في روما</span></a></td></tr>
+              <tr id="admission-spain"><th scope="row"><span class="destination-flag" aria-hidden="true">🇪🇸</span>إسبانيا</th><td>جامعة برشلونة</td><td><a class="admission-link" data-admission-country="إسبانيا" href="https://web.ub.edu/en/web/informacio-academica/admission-with-foreign-qualifications">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة برشلونة</span></a></td></tr>
+              <tr id="admission-hungary"><th scope="row"><span class="destination-flag" aria-hidden="true">🇭🇺</span>المجر</th><td>جامعة إيوتفوش لوراند</td><td><a class="admission-link" data-admission-country="المجر" href="https://www.elte.hu/en/how-to-apply">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة إيوتفوش لوراند</span></a></td></tr>
+              <tr id="admission-romania"><th scope="row"><span class="destination-flag" aria-hidden="true">🇷🇴</span>رومانيا</th><td>جامعة بوخارست</td><td><a class="admission-link" data-admission-country="رومانيا" href="https://unibuc.ro/international/studenti-internationali/?lang=en">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة بوخارست</span></a></td></tr>
+              <tr id="admission-ireland"><th scope="row"><span class="destination-flag" aria-hidden="true">🇮🇪</span>أيرلندا</th><td>كلية ترينيتي دبلن</td><td><a class="admission-link" data-admission-country="أيرلندا" href="https://www.tcd.ie/study/international/how-to-apply/">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – كلية ترينيتي دبلن</span></a></td></tr>
+              <tr id="admission-malta"><th scope="row"><span class="destination-flag" aria-hidden="true">🇲🇹</span>مالطا</th><td>جامعة مالطا</td><td><a class="admission-link" data-admission-country="مالطا" href="https://www.um.edu.mt/study/admissionsadvice/international/">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة مالطا</span></a></td></tr>
+              <tr id="admission-lithuania"><th scope="row"><span class="destination-flag" aria-hidden="true">🇱🇹</span>ليتوانيا</th><td>جامعة فيلنيوس</td><td><a class="admission-link" data-admission-country="ليتوانيا" href="https://www.vu.lt/en/admissions">شروط القبول <span aria-hidden="true">↗</span><span class="sr-only"> – جامعة فيلنيوس</span></a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="admissions-footer">
+          <p class="admissions-note">آخر مراجعة للروابط: <time datetime="2026-11-23">23 نوفمبر 2026</time>.</p>
+          <a class="button button-teal button-small" href="https://education.ec.europa.eu/eu/study-in-europe/country-profiles">دليل دول أوروبا <span aria-hidden="true">←</span></a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="universities" id="universities">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="eyebrow">الجامعات</p><h2>جامعات ومؤسسات يمكنك استكشافها</h2><hr class="section-rule"></div>
+        <p class="university-note"><a href="#admissions">تصفّح روابط القبول الرسمية</a></p>
+        <div class="logos" id="university-logos">
+          <div class="logo-row logo-row-right" dir="ltr">
+            <div class="logo-track">
+              <ul class="logo-group" role="list">
+                <li><img src="assets/partners-10.webp" alt="كلية إس إم كيه" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-13.webp" alt="كلية بانيفيجيس" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-16.webp" alt="جامعة بابش بولياي" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-11.webp" alt="جامعة فيلنيوس" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-15.webp" alt="جامعة بوخارست" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-1.webp" alt="جامعة سيشيني إستفان" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-5.webp" alt="جامعة فيلنيوس التقنية" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-18.webp" alt="كلية كاوناس" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-6.webp" alt="جامعة شوبرون" loading="lazy" decoding="async"></li>
+              </ul>
+            </div>
+          </div>
+          <div class="logo-row logo-row-left" dir="ltr">
+            <div class="logo-track">
+              <ul class="logo-group" role="list">
+                <li><img src="assets/partners-9.webp" alt="جامعة ميكولاس روميريس" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-8.webp" alt="جامعة بانونيا" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-17.webp" alt="جامعة فيتاوتاس ماغنوس" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-7.webp" alt="جامعة بودابست متروبوليتان" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-2.webp" alt="مدرسة أطلس للغات" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-14.webp" alt="إنلينغوا مالطا" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-3.webp" alt="المعهد الإسباني في مرسية" loading="lazy" decoding="async"></li>
+                <li><img src="assets/partners-4.webp" alt="كلية سيدا" loading="lazy" decoding="async"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <button class="logos-toggle" type="button" aria-label="إيقاف حركة الشعارات مؤقتًا" aria-pressed="false" aria-controls="university-logos" hidden><span aria-hidden="true"></span></button>
+      </div>
+    </section>
+
+    <section class="process" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="eyebrow">كيف نعمل</p><h2 id="process-heading">رحلتك خطوة بخطوة</h2><hr class="section-rule"></div>
+        <ol class="process-grid" role="list">
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">01</span>
+            <div class="process-card"><h3>الاستشارة</h3><p>نناقش أهدافك الأكاديمية وميزانيتك ونرتّب خياراتك بحسب الوجهة والتخصص.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">02</span>
+            <div class="process-card"><h3>التقديم</h3><p>نراجع شروط الجامعات ونساعدك على تجهيز المستندات وإعداد طلبات التقديم.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">03</span>
+            <div class="process-card"><h3>القبول والتأشيرة</h3><p>راجع عرض القبول والمتطلبات المرتبطة بالتأشيرة قبل ترتيب موعدك.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true">04</span>
+            <div class="process-card"><h3>السفر</h3><p>خطط للسكن والسفر، وتعرّف على ما ستحتاج إليه عند وصولك إلى وجهتك.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="event" id="event" aria-labelledby="event-heading">
+      <div class="container">
+        <div class="event-grid" data-reveal>
+          <div class="event-copy">
+            <p class="eyebrow">الإرشاد الدراسي</p>
+            <h2 id="event-heading">استشارات إرشاد <span>للدراسة في الخارج</span></h2>
+            <p>استكشف الجامعات والبرامج الدراسية، وتعرّف على خطوات التقديم والوثائق التي تحتاج إلى تجهيزها. حدّد وجهتك والمستوى الدراسي لبدء التخطيط.</p>
+            <a class="button button-yellow" href="#apply">جهّز خطتك الدراسية <span aria-hidden="true">←</span></a>
+          </div>
+          <div class="event-photo">
+            <img src="assets/editorial/barcelona-campus.jpg" alt="طالبة في حرم جامعي في برشلونة" width="720" height="720" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta" data-reveal>
+        <div><h2>ابدأ التخطيط لدراستك في أوروبا</h2><p>اختر وجهتك ومستواك الدراسي، وراجع المصادر الرسمية قبل التقديم.</p></div>
+        <div class="actions"><a class="button button-yellow" href="#study-form">افتح مخطّط الدراسة</a><a class="button button-outline" href="#admissions">راجع شروط القبول</a></div>
+      </div>
+      <nav class="footer-links" aria-label="روابط أسفل الصفحة">
+        <div><h3>وجهات الدراسة</h3><ul><li><a href="#destination-italy">إيطاليا</a></li><li><a href="#destination-spain">إسبانيا</a></li><li><a href="#destination-hungary">المجر</a></li><li><a href="#destination-ireland">أيرلندا</a></li><li><a href="#destinations">جميع الوجهات الدراسية</a></li></ul></div>
+        <div><h3>وجهات أخرى</h3><ul><li><a href="#destination-romania">رومانيا</a></li><li><a href="#destination-malta">مالطا</a></li><li><a href="#destination-lithuania">ليتوانيا</a></li></ul></div>
+        <div><h3>ما نقدمه لك</h3><ul><li><a href="#service-6">ما قبل السفر والوصول</a></li><li><a href="#service-5">السكن الطلابي</a></li><li><a href="#service-4">اللغة والتحضير للاختبارات</a></li><li><a href="#service-3">دعم تأشيرة الدراسة</a></li><li><a href="#service-2">المنح والتمويل الدراسي</a></li><li><a href="#service-1">القبولات الجامعية</a></li></ul></div>
+        <div><h3>إرشاد</h3><ul><li><a href="#about">نبذة عن إرشاد</a></li><li><a href="#admissions">دليل الطالب</a></li><li><a href="#event">الاستشارات الدراسية</a></li><li><a href="#reviews">أدلة الطلاب</a></li><li><a href="#apply">خطّط لدراستك</a></li></ul></div>
+        <div><h3>الجامعات</h3><ul><li><a href="#event">الاستشارات الدراسية</a></li><li><a href="#universities">الجامعات والمؤسسات</a></li><li><a href="#apply">خطّط لدراستك</a></li></ul></div>
+      </nav>
+      <div class="footer-credentials"><strong>جامعات ومؤسسات تعليمية</strong><div><img src="assets/partners-16.webp" alt="جامعة بابش بولياي" loading="lazy"><img src="assets/partners-13.webp" alt="كلية بانيفيجيس" loading="lazy"><img src="assets/partners-9.webp" alt="جامعة ميكولاس روميريس" loading="lazy"></div></div>
+      <div class="footer-brand"><a class="brand" href="#home" aria-label="Irchaad &amp; Beyond Consulting، العودة إلى الصفحة الرئيسية"><img src="assets/irchaad-navbar.png" width="864" height="288" alt="Irchaad &amp; Beyond Consulting"></a><p>إرشاد &amp; Beyond Consulting · الدراسة في أوروبا</p></div>
+      <div class="footer-legal"><p>© 2026 إرشاد للاستشارات التعليمية</p><div><button type="button" data-legal="terms">شروط الاستخدام</button><button type="button" data-legal="privacy">سياسة الخصوصية</button></div></div>
+    </div>
+  </footer>
+
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><h2 id="dialog-title"></h2><button type="button" class="dialog-close" aria-label="إغلاق">×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
