@@ -9,7 +9,7 @@
   <link rel="preload" href="assets/font-7.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/editorial/paris.jpg" as="image">
   <link rel="stylesheet" href="styles.css?v=19">
-  <script src="script.js?v=18" defer></script>
+  <script src="js/translations.js" defer></script><script src="js/language.js" defer></script><script src="js/chat-knowledge.js" defer></script><script src="js/script.js?v=18" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -24,10 +24,10 @@
       <a href="#admissions">دليل الطالب</a>
       <a href="#reviews">أدلة الطلاب</a>
       <a href="#about">نبذة عنا</a>
-    </nav>
+    <a href="pages/contact.html">تواصل معنا</a></nav>
     <div class="header-tools" dir="ltr">
       <button type="button" class="header-search icon-link" data-search aria-label="البحث"><span class="magnifier" aria-hidden="true"></span></button>
-      <button type="button" class="english" data-english>نبذة بالإنجليزية</button>
+      <button type="button" class="english" data-english>English</button>
     </div>
   </header>
 
@@ -58,7 +58,7 @@
         </div>
         <form class="study-form" id="study-form" aria-labelledby="study-form-heading" data-reveal>
           <div class="form-heading">
-            <h2 id="study-form-heading">خطّط لدراستك في أوروبا</h2>
+            <h2 id="study-form-heading">خطّط لدراستك في الخارج</h2>
             <p>اختر وجهتك ومستواك الدراسي لعرض الخطوات التالية.</p>
           </div>
           <div class="form-fields">
@@ -67,7 +67,7 @@
               <div class="form-select">
                 <select id="country" name="country" required>
                   <option value="" disabled selected>اختر الوجهة</option>
-                  <option>إيطاليا</option><option>إسبانيا</option><option>المجر</option><option>رومانيا</option><option>أيرلندا</option><option>مالطا</option><option>ليتوانيا</option><option>لم أحدد بعد</option>
+                  <option>إيطاليا</option><option>إسبانيا</option><option>رومانيا</option><option>الصين</option><option>المجر</option>
                 </select>
               </div>
             </div>
@@ -81,8 +81,8 @@
               </div>
             </div>
           </div>
-          <button class="button button-yellow" type="submit" disabled>اعرض ملخص خطتي الدراسية <span aria-hidden="true">←</span></button>
-          <p class="form-note">تُعرض اختياراتك على جهازك فقط.</p>
+          <button class="button button-yellow" type="submit" disabled>أرسل خطتي عبر واتساب <span aria-hidden="true">←</span></button>
+          <p class="form-note">سيفتح واتساب برسالة تتضمن اختياراتك. اضغط إرسال داخل واتساب لإتمام الطلب.</p>
           <noscript><p><a class="admission-link" href="#admissions">افتح دليل القبول</a> مباشرةً عند إيقاف JavaScript.</p></noscript>
         </form>
       </div>
@@ -105,8 +105,8 @@
     <section class="destinations" id="destinations">
       <div class="container">
         <div class="section-heading" data-reveal>
-          <p class="eyebrow">اختر مسارك</p><h2>وجهات الدراسة في أوروبا</h2><hr class="section-rule">
-          <p>استكشف المدن الجامعية والبرامج الأكاديمية في أوروبا وابدأ التخطيط لرحلتك الدراسية.</p>
+          <p class="eyebrow">اختر مسارك</p><h2>وجهات الدراسة في الخارج</h2><hr class="section-rule">
+          <p>استكشف المدن الجامعية والبرامج الأكاديمية في وجهاتنا وابدأ التخطيط لرحلتك الدراسية.</p>
         </div>
         <div class="destination-grid" id="destination-grid"></div>
         <noscript><p><a class="admission-link" href="#admissions">استعرض الوجهات وروابط القبول</a>.</p></noscript>
@@ -179,30 +179,29 @@
           <div class="logo-row logo-row-right" dir="ltr">
             <div class="logo-track">
               <ul class="logo-group" role="list">
-                <li><img src="assets/partners-10.webp" alt="كلية إس إم كيه" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-13.webp" alt="كلية بانيفيجيس" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-16.webp" alt="جامعة بابش بولياي" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-11.webp" alt="جامعة فيلنيوس" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-15.webp" alt="جامعة بوخارست" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-1.webp" alt="جامعة سيشيني إستفان" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-5.webp" alt="جامعة فيلنيوس التقنية" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-18.webp" alt="كلية كاوناس" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-6.webp" alt="جامعة شوبرون" loading="lazy" decoding="async"></li>
-              </ul>
+<li><img src="assets/universities/unibo.png" alt="University of Bologna — UNIBO" title="University of Bologna — UNIBO" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/uniroma1.svg" alt="Sapienza University of Rome — UNIROMA1" title="Sapienza University of Rome — UNIROMA1" loading="lazy" decoding="async"></li>
+<li class="logo-on-navy"><img src="assets/universities/unipd.svg" alt="University of Padua — UNIPD" title="University of Padua — UNIPD" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/unito.jpg" alt="University of Turin — UNITO" title="University of Turin — UNITO" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/unipi.svg" alt="University of Pisa — UNIPI" title="University of Pisa — UNIPI" loading="lazy" decoding="async"></li>
+<li class="logo-on-navy"><img src="assets/universities/unipr.svg" alt="University of Parma — UNIPR" title="University of Parma — UNIPR" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/unisi.jpg" alt="University of Siena — UNISI" title="University of Siena — UNISI" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/unina.jpg" alt="University of Naples Federico II — UNINA" title="University of Naples Federico II — UNINA" loading="lazy" decoding="async"></li>
+</ul>
             </div>
           </div>
           <div class="logo-row logo-row-left" dir="ltr">
             <div class="logo-track">
               <ul class="logo-group" role="list">
-                <li><img src="assets/partners-9.webp" alt="جامعة ميكولاس روميريس" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-8.webp" alt="جامعة بانونيا" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-17.webp" alt="جامعة فيتاوتاس ماغنوس" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-7.webp" alt="جامعة بودابست متروبوليتان" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-2.webp" alt="مدرسة أطلس للغات" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-14.webp" alt="إنلينغوا مالطا" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-3.webp" alt="المعهد الإسباني في مرسية" loading="lazy" decoding="async"></li>
-                <li><img src="assets/partners-4.webp" alt="كلية سيدا" loading="lazy" decoding="async"></li>
-              </ul>
+<li><img src="assets/universities/polito.svg" alt="Politecnico di Torino — POLITO" title="Politecnico di Torino — POLITO" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/polimi.svg" alt="Politecnico di Milano — POLIMI" title="Politecnico di Milano — POLIMI" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/vu.svg" alt="Vilnius University (VU)" title="Vilnius University (VU)" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/vilniustech.png" alt="VILNIUS TECH" title="VILNIUS TECH" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/mru.webp" alt="Mykolas Romeris University (MRU)" title="Mykolas Romeris University (MRU)" loading="lazy" decoding="async"></li>
+<li class="logo-on-navy"><img src="assets/universities/vmu.png" alt="Vytautas Magnus University (VMU)" title="Vytautas Magnus University (VMU)" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/ktu.svg" alt="Kaunas University of Technology (KTU)" title="Kaunas University of Technology (KTU)" loading="lazy" decoding="async"></li>
+<li><img src="assets/universities/smk.png" alt="SMK College of Applied Sciences (SMK)" title="SMK College of Applied Sciences (SMK)" loading="lazy" decoding="async"></li>
+</ul>
             </div>
           </div>
         </div>
@@ -233,6 +232,11 @@
         </ol>
       </div>
     </section>
+<section class="stories-section" aria-label="تجارب طلبة إرشاد"><div class="container"><div class="stories-controls"><button type="button" id="story-prev" aria-label="الفيديو السابق">‹</button><button type="button" id="story-next" aria-label="الفيديو التالي">›</button></div><div class="stories-stage"><button type="button" class="story-card" data-video="assets/reels/part-1.mp4" data-title="أسئلة وأجوبة من المطار — الجزء الأول" aria-label="شغّل أسئلة وأجوبة من المطار — الجزء الأول"><img src="assets/reels/part-1.png" alt="أسئلة وأجوبة من المطار — الجزء الأول" width="279" height="497" loading="lazy"><span class="story-play" aria-hidden="true">▶</span><span class="story-caption">أسئلة وأجوبة من المطار — الجزء الأول</span></button><button type="button" class="story-card" data-video="assets/reels/journey.mp4" data-title="طلبتنا متوجهون إلى إيطاليا" aria-label="شغّل طلبتنا متوجهون إلى إيطاليا"><img src="assets/reels/journey.png" alt="طلبتنا متوجهون إلى إيطاليا" width="279" height="497" loading="lazy"><span class="story-play" aria-hidden="true">▶</span><span class="story-caption">طلبتنا متوجهون إلى إيطاليا</span></button><button type="button" class="story-card" data-video="assets/reels/part-2.mp4" data-title="أسئلة وأجوبة من المطار — الجزء الثاني" aria-label="شغّل أسئلة وأجوبة من المطار — الجزء الثاني"><img src="assets/reels/part-2.png" alt="أسئلة وأجوبة من المطار — الجزء الثاني" width="279" height="497" loading="lazy"><span class="story-play" aria-hidden="true">▶</span><span class="story-caption">أسئلة وأجوبة من المطار — الجزء الثاني</span></button><button type="button" class="story-card" data-video="assets/reels/interview-1.mp4" data-title="قصة طالبة ورحلتها إلى إيطاليا — الجزء الأول" aria-label="شغّل قصة طالبة ورحلتها إلى إيطاليا — الجزء الأول"><img src="assets/reels/interview-1.png" alt="قصة طالبة ورحلتها إلى إيطاليا — الجزء الأول" width="280" height="498" loading="lazy"><span class="story-play" aria-hidden="true">▶</span><span class="story-caption">قصة طالبة ورحلتها إلى إيطاليا — الجزء الأول</span></button><button type="button" class="story-card" data-video="assets/reels/interview-2.mp4" data-title="قصة طالبة ورحلتها إلى إيطاليا — الجزء الثاني" aria-label="شغّل قصة طالبة ورحلتها إلى إيطاليا — الجزء الثاني"><img src="assets/reels/interview-2.png" alt="قصة طالبة ورحلتها إلى إيطاليا — الجزء الثاني" width="280" height="498" loading="lazy"><span class="story-play" aria-hidden="true">▶</span><span class="story-caption">قصة طالبة ورحلتها إلى إيطاليا — الجزء الثاني</span></button></div></div></section><dialog id="story-player" aria-label="مشغل فيديو إرشاد"><button type="button" id="story-player-close" aria-label="إغلاق الفيديو">×</button><video id="story-video" controls playsinline preload="none"></video></dialog>
+<section class="student-results" aria-label="صور القبول والتأشيرات"><div class="container">
+<div id="results-window" class="results-rows"><div class="results-window results-square" dir="ltr"><div class="results-track"><ul class="results-group"><li><img src="assets/student-results/result-01.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-02.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-03.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-04.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-05.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-06.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-07.jpg" alt="تأشيرة دراسية" loading="lazy" decoding="async"></li></ul></div></div><div class="results-window results-portrait" dir="ltr"><div class="results-track"><ul class="results-group"><li><img src="assets/student-results/result-08.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-09.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-10.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-11.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-12.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-13.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-14.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-15.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li><li><img src="assets/student-results/result-16.jpg" alt="قبول جامعي" loading="lazy" decoding="async"></li></ul></div></div></div><button type="button" id="results-pause" class="button button-teal" aria-controls="results-window" aria-pressed="false">إيقاف الحركة مؤقتًا</button>
+</div></section>
+
 
     <section class="event" id="event" aria-labelledby="event-heading">
       <div class="container">
@@ -258,15 +262,14 @@
         <div class="actions"><a class="button button-yellow" href="#study-form">افتح مخطّط الدراسة</a><a class="button button-outline" href="#admissions">راجع شروط القبول</a></div>
       </div>
       <nav class="footer-links" aria-label="روابط أسفل الصفحة">
-        <div><h3>وجهات الدراسة</h3><ul><li><a href="#destination-italy">إيطاليا</a></li><li><a href="#destination-spain">إسبانيا</a></li><li><a href="#destination-hungary">المجر</a></li><li><a href="#destination-ireland">أيرلندا</a></li><li><a href="#destinations">جميع الوجهات الدراسية</a></li></ul></div>
-        <div><h3>وجهات أخرى</h3><ul><li><a href="#destination-romania">رومانيا</a></li><li><a href="#destination-malta">مالطا</a></li><li><a href="#destination-lithuania">ليتوانيا</a></li></ul></div>
+        <div><h3>وجهات الدراسة</h3><ul><li><a href="pages/italy.html">إيطاليا</a></li><li><a href="pages/spain.html">إسبانيا</a></li><li><a href="pages/romania.html">رومانيا</a></li><li><a href="pages/china.html">الصين</a></li><li><a href="pages/hungary.html">المجر</a></li></ul></div>
         <div><h3>ما نقدمه لك</h3><ul><li><a href="#service-6">ما قبل السفر والوصول</a></li><li><a href="#service-5">السكن الطلابي</a></li><li><a href="#service-4">اللغة والتحضير للاختبارات</a></li><li><a href="#service-3">دعم تأشيرة الدراسة</a></li><li><a href="#service-2">المنح والتمويل الدراسي</a></li><li><a href="#service-1">القبولات الجامعية</a></li></ul></div>
         <div><h3>إرشاد</h3><ul><li><a href="#about">نبذة عن إرشاد</a></li><li><a href="#admissions">دليل الطالب</a></li><li><a href="#event">الاستشارات الدراسية</a></li><li><a href="#reviews">أدلة الطلاب</a></li><li><a href="#apply">خطّط لدراستك</a></li></ul></div>
         <div><h3>الجامعات</h3><ul><li><a href="#event">الاستشارات الدراسية</a></li><li><a href="#universities">الجامعات والمؤسسات</a></li><li><a href="#apply">خطّط لدراستك</a></li></ul></div>
       </nav>
       <div class="footer-credentials"><strong>جامعات ومؤسسات تعليمية</strong><div><img src="assets/partners-16.webp" alt="جامعة بابش بولياي" loading="lazy"><img src="assets/partners-13.webp" alt="كلية بانيفيجيس" loading="lazy"><img src="assets/partners-9.webp" alt="جامعة ميكولاس روميريس" loading="lazy"></div></div>
       <div class="footer-brand"><a class="brand" href="#home" aria-label="Irchaad &amp; Beyond Consulting، العودة إلى الصفحة الرئيسية"><img src="assets/irchaad-navbar.png" width="864" height="288" alt="Irchaad &amp; Beyond Consulting"></a><p>إرشاد &amp; Beyond Consulting · الدراسة في أوروبا</p></div>
-      <div class="footer-legal"><p>© 2026 إرشاد للاستشارات التعليمية</p><div><button type="button" data-legal="terms">شروط الاستخدام</button><button type="button" data-legal="privacy">سياسة الخصوصية</button></div></div>
+      <div class="footer-socials" aria-label="التواصل الاجتماعي"><a href="https://wa.me/212786612730" target="_blank" rel="noopener" aria-label="WhatsApp — Italy and Spain"><svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 2.9 23.4L.8 31.2l8-2.1A15.2 15.2 0 1 0 16 .8Zm0 27.5a12.5 12.5 0 0 1-6.4-1.8l-.5-.3-4.7 1.2 1.3-4.5-.4-.6A12.6 12.6 0 1 1 16 28.3Zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1 0 1.8 1.3 3.5 1.5 3.8.2.2 2.6 4 6.4 5.6.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.5Z"/></svg></a><a href="https://wa.me/212708991984" target="_blank" rel="noopener" aria-label="WhatsApp — Romania, China and Hungary"><svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 2.9 23.4L.8 31.2l8-2.1A15.2 15.2 0 1 0 16 .8Zm0 27.5a12.5 12.5 0 0 1-6.4-1.8l-.5-.3-4.7 1.2 1.3-4.5-.4-.6A12.6 12.6 0 1 1 16 28.3Zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1 0 1.8 1.3 3.5 1.5 3.8.2.2 2.6 4 6.4 5.6.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.5Z"/></svg></a><a href="https://www.instagram.com/irchaad_consulting/" target="_blank" rel="noopener" aria-label="Instagram — irchaad_consulting"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="footer-contact-link" href="pages/contact.html">تواصل معنا</a></div><div class="footer-legal"><p>© 2026 إرشاد للاستشارات التعليمية</p><div><button type="button" data-legal="terms">شروط الاستخدام</button><button type="button" data-legal="privacy">سياسة الخصوصية</button></div></div>
     </div>
   </footer>
 
@@ -274,5 +277,24 @@
     <div class="dialog-top"><h2 id="dialog-title"></h2><button type="button" class="dialog-close" aria-label="إغلاق">×</button></div>
     <div id="dialog-content"></div>
   </dialog>
+  <button type="button" id="whatsapp-button" class="whatsapp-button" aria-label="تواصل معنا عبر واتساب" title="تواصل معنا عبر واتساب">
+    <svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 2.9 23.4L.8 31.2l8-2.1A15.2 15.2 0 1 0 16 .8Zm0 27.5a12.5 12.5 0 0 1-6.4-1.8l-.5-.3-4.7 1.2 1.3-4.5-.4-.6A12.6 12.6 0 1 1 16 28.3Zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1 0 1.8 1.3 3.5 1.5 3.8.2.2 2.6 4 6.4 5.6.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.5Z"/></svg>
+  </button>
+  <aside class="irchaad-chat" aria-label="Ask Irchaad">
+    <div id="chat-invitation" class="chat-invitation" hidden>
+      <button type="button" id="chat-invite-open">Ask Irchaad <span lang="ar">اسأل إرشاد</span></button>
+      <button type="button" id="chat-invite-close" aria-label="إغلاق الدعوة">×</button>
+    </div>
+    <section id="irchaad-chat-panel" class="chat-panel" aria-labelledby="chat-heading" hidden>
+      <header class="chat-header"><img src="assets/irchaad-favicon.png" alt="" width="40" height="40"><div><h2 id="chat-heading">Ask Irchaad</h2><p>مساعدك للدراسة في الخارج</p></div><button type="button" id="chat-close" aria-label="إغلاق المحادثة">×</button></header>
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <p class="chat-message">مرحبًا بك في إرشاد! يمكنني مساعدتك بمعلومات عامة عن الدراسة في إيطاليا وإسبانيا ورومانيا والصين. ما سؤالك؟</p>
+      </div>
+      <div class="chat-suggestions"><button type="button">الوجهات المتاحة</button><button type="button">وثائق القبول</button><button type="button">تكلفة الدراسة</button></div>
+      <form id="chat-form" class="chat-form"><label class="sr-only" for="chat-question">اكتب سؤالك</label><input id="chat-question" placeholder="اكتب سؤالك هنا…" autocomplete="off" maxlength="600" required><button type="submit">إرسال</button></form>
+      <p class="chat-note">إجابات من دليل إرشاد وصفحات الموقع. أكّد الشروط والمواعيد مع الجهات الرسمية.</p>
+    </section>
+    <button type="button" id="chat-toggle" class="chat-toggle" aria-label="Ask Irchaad — اسأل إرشاد" aria-expanded="false" aria-controls="irchaad-chat-panel"><img src="assets/irchaad-favicon.png" alt="" width="44" height="44"></button>
+  </aside>
 </body>
 </html>
