@@ -749,3 +749,38 @@ html[dir="ltr"] .hero h1 { font-size: clamp(32px, 4.5vw, 54px); }
 @media (max-width: 850px) { .contact-grid { grid-template-columns: 1fr; } .contact-card h2 { min-height: 0; } }
 
 .destination-card:last-child { grid-column: auto; }
+
+.about-hero { background: #062c5d; color: white; padding: clamp(50px, 7vw, 100px) 0; }
+.about-hero-grid { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 60px; }
+.about-hero .eyebrow { color: #09c8f9; margin-bottom: 20px; }
+.about-hero h1 { font-size: clamp(34px, 5vw, 58px); margin-bottom: 24px; }
+.about-hero .button { margin-top: 28px; }
+.about-impact { border: 1px solid #ffffff40; border-radius: 26px; padding: 50px 25px; text-align: center; background: #ffffff08; }
+.about-impact strong { display: block; color: #09c8f9; font-size: clamp(52px, 7vw, 84px); line-height: 1.2; }
+.about-impact p { margin-top: 18px; }
+.about-content { padding-block: 65px; }
+.about-content h2 { font-size: clamp(28px, 3vw, 38px); margin-bottom: 22px; }
+.about-introduction { max-width: 920px; margin-inline: auto; margin-bottom: 65px; }
+.about-introduction p + p { margin-top: 18px; }
+.founder-section { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); border: 1px solid #d6e3ec; border-radius: 26px; overflow: hidden; background: #f3f8fc; }
+.founder-photo img { width: 100%; height: 100%; max-height: 620px; object-fit: cover; object-position: center 25%; }
+.founder-copy { align-self: center; padding: clamp(25px, 4vw, 50px); }
+.founder-copy .eyebrow { color: #005677; margin-bottom: 12px; }
+.founder-role { color: #005677; font-weight: 700; margin-bottom: 20px; }
+.founder-copy p + p { margin-top: 18px; }
+.founder-copy .button { margin-top: 25px; }
+.about-values, .about-team, .about-approach { margin-top: 70px; }
+.about-values-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.about-value { background: #062c5d; color: #e2eff9; padding: 28px; border-radius: 20px; }
+.about-value h3 { color: #70dbff; margin-bottom: 18px; font-size: 22px; }
+.team-intro { max-width: 850px; margin-bottom: 30px; }
+.team-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
+.team-card { padding: 28px 22px; border: 1px solid #d6e3ec; border-radius: 20px; background: white; box-shadow: 0 5px 20px #062c5d0a; }
+.team-monogram { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 18px; background: #e4f7fd; color: #062c5d; font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+.team-placeholder { font-size: 14px; color: #52636b; margin-bottom: 8px; }
+.team-card h3 { color: #062c5d; font-size: 25px; margin-bottom: 12px; }
+.team-role { color: #005677; font-weight: 700; margin-bottom: 16px; }
+.about-approach { background: #f3f8fc; border-radius: 24px; padding: 35px; }
+.about-approach .actions { margin-top: 28px; }
+@media(max-width:950px) { .team-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .about-values-grid { grid-template-columns: 1fr; } }
+@media(max-width:650px) { .about-hero-grid, .founder-section { grid-template-columns: 1fr; gap: 28px; } .founder-section { gap: 0; } .founder-photo img { max-height: 480px; } .team-grid { grid-template-columns: 1fr; } .about-impact { padding: 28px; } }
