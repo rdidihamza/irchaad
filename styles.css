@@ -747,3 +747,5 @@ html[dir="ltr"] .hero h1 { font-size: clamp(32px, 4.5vw, 54px); }
 .footer-socials > a:hover { color: #09c8f9; border-color: #09c8f9; }
 .footer-contact-link { margin-inline-start: 8px; }
 @media (max-width: 850px) { .contact-grid { grid-template-columns: 1fr; } .contact-card h2 { min-height: 0; } }
+
+.destination-card:last-child { grid-column: auto; }

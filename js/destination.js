@@ -55,7 +55,7 @@ function getWebsiteFallbackAnswer(question) {
   if (/رومانيا|romania/.test(text))
     return "للدراسة في رومانيا، حدد البرنامج ولغة التدريس وراجع متطلبات الشهادة والوثائق والمواعيد لدى الجامعة. يمكنك فتح دليل القبول واختيار رومانيا في مخطّط الدراسة.";
   if (/دول|وجه|countr|destination/.test(text))
-    return "يتيح مخطّط الدراسة اختيار إيطاليا وإسبانيا ورومانيا والصين والمجر. ما الوجهة والتخصص والمستوى الدراسي الذي يهمك؟";
+    return "يتيح مخطّط الدراسة اختيار إيطاليا وإسبانيا ورومانيا والصين والمجر وألمانيا. ما الوجهة والتخصص والمستوى الدراسي الذي يهمك؟";
   if (/مرحبا|سلام|اهلا|hello|hi\b/.test(text))
     return "مرحبًا! أنا مساعد إرشاد الآلي. اسألني عن الوجهات أو وثائق القبول أو التأشيرة أو السكن أو تكاليف الدراسة.";
   if (/تواصل|واتساب|whatsapp|contact|هاتف/.test(text))
@@ -92,6 +92,13 @@ document.querySelectorAll(".chat-suggestions button").forEach((button) => {
 });
 
 function getIrchaadAnswer(question) {
+ if (/germany|german|deutsch|ausbildung|المانيا|ألمانيا|اوسبيلد|أوسبيلد|اوسبيلون|اوسبيلدون/i.test(question)) {
+  lastIrchaadSource = {source: window.irchaadLanguage === "en" ? "Germany guide" : "دليل ألمانيا", url:"pages/germany.html"};
+  return window.irchaadLanguage === "en"
+   ? "Irchaad supports Germany routes for Ausbildung, university study and job applications. We help compare options, organise documents, prepare CVs and applications and get ready for interviews. Requirements depend on the route and receiving institution. Which route interests you, and what is your qualification and language level?"
+   : "تواكبك إرشاد في مسارات ألمانيا: التكوين المهني Ausbildung، الدراسة الجامعية، والمساعدة في البحث عن عمل. نساعدك على مقارنة الخيارات وتنظيم الوثائق وتجهيز السيرة الذاتية وطلبات الترشح والاستعداد للمقابلات. تختلف الشروط حسب المسار والجهة المستقبلة. ما المسار الذي يهمك، وما شهادتك ومستواك اللغوي؟";
+ }
+
  if (window.irchaadLanguage === "en") {
    lastIrchaadSource = null;
    return getEnglishIrchaadAnswer(question);
