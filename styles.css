@@ -785,3 +785,39 @@ html[dir="ltr"] .hero h1 { font-size: clamp(32px, 4.5vw, 54px); }
 @media(max-width:650px) { .about-hero-grid, .founder-section { grid-template-columns: 1fr; gap: 28px; } .founder-section { gap: 0; } .founder-photo img { max-height: 480px; } .team-grid { grid-template-columns: 1fr; } .about-impact { padding: 28px; } }
 
 .team-avatar { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 14px; margin-bottom: 24px; }
+
+.floating-notification {
+ position: absolute;
+ top: -4px;
+ right: -4px;
+ z-index: 1;
+ display: grid;
+ place-items: center;
+ min-width: 23px;
+ height: 23px;
+ padding: 0 5px;
+ border: 2px solid white;
+ border-radius: 50%;
+ background: #d82737;
+ color: white;
+ font: 700 13px/1 Arial, sans-serif;
+ pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+ .whatsapp-button { animation: whatsapp-attention 3s ease-out infinite, floating-wiggle 6s ease-in-out infinite; }
+ .chat-toggle { animation: irchaad-attention 3s ease-out 1.5s infinite, floating-wiggle 6s ease-in-out 3s infinite; }
+ @keyframes whatsapp-attention {
+  0% { box-shadow: 0 5px 20px #062c5d40, 0 0 0 0 #25d36666; }
+  70%,100% { box-shadow: 0 5px 20px #062c5d40, 0 0 0 16px #25d36600; }
+ }
+ @keyframes irchaad-attention {
+  0% { box-shadow: 0 5px 20px #062c5d40, 0 0 0 0 #09c8f966; }
+  70%,100% { box-shadow: 0 5px 20px #062c5d40, 0 0 0 16px #09c8f900; }
+ }
+ @keyframes floating-wiggle {
+  0%,88%,100% { rotate: 0deg; }
+  91%,97% { rotate: -4deg; }
+  94% { rotate: 4deg; }
+ }
+ .whatsapp-button:is(:hover,:focus-visible), .chat-toggle:is(:hover,:focus-visible) { animation-play-state: paused; }
+}
