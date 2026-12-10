@@ -821,3 +821,28 @@ html[dir="ltr"] .hero h1 { font-size: clamp(32px, 4.5vw, 54px); }
  }
  .whatsapp-button:is(:hover,:focus-visible), .chat-toggle:is(:hover,:focus-visible) { animation-play-state: paused; }
 }
+
+/* Anchor the WhatsApp control independently of its animated button on mobile Safari. */
+.whatsapp-widget {
+ position: fixed;
+ right: calc(20px + env(safe-area-inset-right, 0px));
+ bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+ width: 62px;
+ height: 62px;
+ z-index: 1000;
+ overflow: visible;
+ direction: ltr;
+}
+.whatsapp-widget .whatsapp-button {
+ position: relative;
+ inset: auto;
+ width: 100%;
+ height: 100%;
+ margin: 0;
+ overflow: visible;
+ isolation: isolate;
+}
+.whatsapp-widget .whatsapp-button svg { grid-area: 1 / 1; }
+@media(max-width: 600px) {
+ .whatsapp-widget { width: 58px; height: 58px; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+}
