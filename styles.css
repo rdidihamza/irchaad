@@ -602,6 +602,7 @@ dialog::backdrop { background: #04162dd9; }
 .destination-page ~ .site-footer [data-reveal] { opacity: 1; }
 
 .student-results { padding: 20px 0 70px; }
+.student-results .results-gallery { padding-block-start: clamp(32px, 5vw, 72px); }
 .student-results .section-heading::after {
   content: "";
   display: block;
