@@ -417,7 +417,7 @@ setInterval(() => {
   if (resultsPaused || reducedMotion.matches || document.hidden) return;
   centerResult = (centerResult + 1) % resultSlides.length;
   positionResults();
-}, 1000);
+}, 2000);
 document.querySelector('#results-pause').addEventListener('click', (event) => {
   resultsPaused = !resultsPaused;
   event.currentTarget.setAttribute('aria-pressed', String(resultsPaused));
