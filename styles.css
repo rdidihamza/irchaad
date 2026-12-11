@@ -847,3 +847,50 @@ html[dir="ltr"] .hero h1 { font-size: clamp(32px, 4.5vw, 54px); }
 @media(max-width: 600px) {
  .whatsapp-widget { width: 58px; height: 58px; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
 }
+
+.founder-section, .team-card { position: relative; }
+.member-greeting {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  overflow: hidden;
+  background: white;
+  color: #062c5d;
+  place-content: center;
+  justify-items: center;
+  grid-template-columns: 100%;
+  font-size: clamp(22px, 3vw, 36px);
+}
+.greeting-portrait, .greeting-portrait i {
+  background: url("assets/team/greetings.webp") var(--portrait-position) / 300% 200% no-repeat;
+  aspect-ratio: 1;
+}
+.greeting-portrait { width: min(70%, 260px); position: relative; }
+.greeting-portrait i {
+  position: absolute;
+  width: 52%;
+  right: -20%;
+  bottom: 6%;
+  background-position: 100% 100%;
+  mix-blend-mode: multiply;
+  transform-origin: 30% 80%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .is-greeting:not(:focus-within) { animation: member-turn 3s ease-in-out; }
+  .is-greeting:not(:focus-within) .member-greeting {
+    display: grid;
+    animation: member-reveal 3s step-end both;
+  }
+  .is-greeting .greeting-portrait i { animation: member-wave .55s ease-in-out infinite alternate; }
+}
+@keyframes member-turn {
+  0%, 24%, 76%, 100% { transform: perspective(1200px) rotateY(0); }
+  12%, 88% { transform: perspective(1200px) rotateY(89.8deg); }
+}
+@keyframes member-reveal {
+  0%, 88%, 100% { visibility: hidden; }
+  12% { visibility: visible; }
+}
+@keyframes member-wave { from { transform: rotate(-13deg); } to { transform: rotate(12deg); } }
