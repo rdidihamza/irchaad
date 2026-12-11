@@ -6,7 +6,7 @@ menuToggle.addEventListener("click", () => {
   navigation.classList.toggle("open", open);
 });
 document.querySelector("#whatsapp-button").addEventListener("click", () => { window.location.href = "https://wa.me/212708991984"; });
-document.querySelectorAll("[data-legal]").forEach(button => button.addEventListener("click", () => { window.location.href = "../index.html#contact"; }));
+document.querySelectorAll("[data-legal]").forEach(button => button.addEventListener("click", () => { window.location.href = "/#contact"; }));
 const chatToggle = document.querySelector("#chat-toggle");
 const chatPanel = document.querySelector("#irchaad-chat-panel");
 const chatInvitation = document.querySelector("#chat-invitation");
@@ -93,7 +93,7 @@ document.querySelectorAll(".chat-suggestions button").forEach((button) => {
 
 function getIrchaadAnswer(question) {
  if (/germany|german|deutsch|ausbildung|المانيا|ألمانيا|اوسبيلد|أوسبيلد|اوسبيلون|اوسبيلدون/i.test(question)) {
-  lastIrchaadSource = {source: window.irchaadLanguage === "en" ? "Germany guide" : "دليل ألمانيا", url:"pages/germany.html"};
+  lastIrchaadSource = {source: window.irchaadLanguage === "en" ? "Germany guide" : "دليل ألمانيا", url:"pages/germany"};
   return window.irchaadLanguage === "en"
    ? "Irchaad supports Germany routes for Ausbildung, university study and job applications. We help compare options, organise documents, prepare CVs and applications and get ready for interviews. Requirements depend on the route and receiving institution. Which route interests you, and what is your qualification and language level?"
    : "تواكبك إرشاد في مسارات ألمانيا: التكوين المهني Ausbildung، الدراسة الجامعية، والمساعدة في البحث عن عمل. نساعدك على مقارنة الخيارات وتنظيم الوثائق وتجهيز السيرة الذاتية وطلبات الترشح والاستعداد للمقابلات. تختلف الشروط حسب المسار والجهة المستقبلة. ما المسار الذي يهمك، وما شهادتك ومستواك اللغوي؟";
@@ -118,5 +118,5 @@ function getIrchaadAnswer(question) {
 let lastIrchaadSource = null;
 
 document.querySelectorAll(".search-toggle, .language-toggle").forEach(button => {
- button.addEventListener("click", () => { window.location.href = "../index.html"; });
+ button.addEventListener("click", () => { window.location.href = "/"; });
 });

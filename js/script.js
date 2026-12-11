@@ -88,7 +88,7 @@ document.querySelector("#service-grid").innerHTML = services.map(({ title, image
 `).join("");
 
 document.querySelector("#destination-grid").innerHTML = destinations.map(({ slug, country, image }) => `
-  <a class="destination-card" id="destination-${slug}" href="pages/${slug}.html" data-reveal aria-label="دليل الدراسة في ${country}">
+  <a class="destination-card" id="destination-${slug}" href="pages/${slug}" data-reveal aria-label="دليل الدراسة في ${country}">
     <img src="assets/destinations/${image}" alt="معالم من ${country}" loading="lazy">
     <span><strong>${country}</strong><small>اكتشف الوجهة</small></span>
   </a>
@@ -109,7 +109,7 @@ function openDialog(title, content) {
 }
 
 function showDestination(index) {
-  window.location.href = "pages/" + destinations[index].slug + ".html?lang=" + (window.irchaadLanguage || "ar");
+  window.location.href = "pages/" + destinations[index].slug + "?lang=" + (window.irchaadLanguage || "ar");
 }
 
 function setMenu(open) {
@@ -464,7 +464,7 @@ showStory(currentStory);
 
 function getIrchaadAnswer(question) {
  if (/germany|german|deutsch|ausbildung|المانيا|ألمانيا|اوسبيلد|أوسبيلد|اوسبيلون|اوسبيلدون/i.test(question)) {
-  lastIrchaadSource = {source: window.irchaadLanguage === "en" ? "Germany guide" : "دليل ألمانيا", url:"pages/germany.html"};
+  lastIrchaadSource = {source: window.irchaadLanguage === "en" ? "Germany guide" : "دليل ألمانيا", url:"pages/germany"};
   return window.irchaadLanguage === "en"
    ? "Irchaad supports Germany routes for Ausbildung, university study and job applications. We help compare options, organise documents, prepare CVs and applications and get ready for interviews. Requirements depend on the route and receiving institution. Which route interests you, and what is your qualification and language level?"
    : "تواكبك إرشاد في مسارات ألمانيا: التكوين المهني Ausbildung، الدراسة الجامعية، والمساعدة في البحث عن عمل. نساعدك على مقارنة الخيارات وتنظيم الوثائق وتجهيز السيرة الذاتية وطلبات الترشح والاستعداد للمقابلات. تختلف الشروط حسب المسار والجهة المستقبلة. ما المسار الذي يهمك، وما شهادتك ومستواك اللغوي؟";

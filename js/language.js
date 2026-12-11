@@ -42,7 +42,7 @@
      const href = node.getAttribute("href");
      if(href && !href.startsWith("#") && !/^(https?:|mailto:|tel:)/.test(href)) {
        const url = new URL(href,location.href);
-       if(url.pathname.endsWith(".html")) { url.searchParams.set("lang","en"); node.setAttribute("href",url.pathname+url.search+url.hash); }
+       if((url.pathname === "/" || /^\/pages\/[^/.]+$/.test(url.pathname))) { url.searchParams.set("lang","en"); node.setAttribute("href",url.pathname+url.search+url.hash); }
      }
    }
    for (const child of [...node.childNodes]) process(child);
