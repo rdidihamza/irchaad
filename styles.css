@@ -602,7 +602,9 @@ dialog::backdrop { background: #04162dd9; }
 .destination-page ~ .site-footer [data-reveal] { opacity: 1; }
 
 .student-results { padding: 20px 0 70px; }
-.student-results .results-gallery { margin-block-start: clamp(32px, 5vw, 72px); padding-block: 35px; background: radial-gradient(ellipse at 50% 30%, #125baa 0, #062c5d 48%, #041428 100%); border-radius: 24px; }
+.student-results .results-media { overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #125baa 0, #062c5d 48%, #041428 100%); border-radius: 50% / 3%; padding-bottom: 45px; }
+.student-results .stories-section { background: transparent; border-radius: 0; }
+.student-results .results-gallery { padding-block-start: clamp(32px, 5vw, 72px); }
 .student-results .section-heading::after {
   content: "";
   display: block;
