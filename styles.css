@@ -612,23 +612,21 @@ dialog::backdrop { background: #04162dd9; }
   border-radius: 2px;
   margin: 16px auto clamp(24px, 3vw, 38px);
 }
-.results-window { overflow: hidden; min-width: 0; }
-.results-track { display: flex; width: max-content; animation: results-scroll 75s linear infinite; }
-.results-group { display: flex; flex: 0 0 auto; width: max-content; margin: 0; padding: 0; list-style: none; }
-.results-group li { flex: 0 0 300px; width: 300px; padding: 0 12px; }
-.results-group img { display: block; width: 276px; aspect-ratio: 2 / 3; height: auto; object-fit: cover; border-radius: 14px; }
-#results-pause { display: flex; margin: 24px auto 0; }
-.results-window.is-paused .results-track { animation-play-state: paused; }
-@keyframes results-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (max-width: 600px) {
-  .results-group li { flex-basis: 250px; width: 250px; padding: 0 9px; }
-  .results-group img { width: 232px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .results-track { animation: none; }
-  .results-window { overflow-x: auto; }
-  .results-group[aria-hidden="true"] { display: none; }
-  #results-pause { display: none; }
+.results-window { --card-width: clamp(155px, 54vw, 280px); overflow-x: auto; }
+.results-group { display: flex; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.results-group li { flex: none; width: var(--card-width); }
+.results-group img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 18px; }
+#results-pause { display: none; margin: 24px auto 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .results-window.is-ready { overflow: hidden; }
+  .is-ready .results-group { position: relative; height: calc(var(--card-width) * 1.5); perspective: 1100px; }
+  .is-ready .results-group li {
+    position: absolute; left: 50%; top: 0;
+    transform: translateX(calc(-50% + var(--slot) * 84%)) rotateY(var(--tilt)) scale(var(--scale));
+    opacity: var(--opacity); z-index: var(--layer);
+    transition: transform .55s ease-in-out, opacity .55s ease-in-out;
+  }
+  .results-window.is-ready + #results-pause { display: flex; }
 }
 
 .instagram-reels { padding: 40px 0 24px; background: #f3f8fc; }

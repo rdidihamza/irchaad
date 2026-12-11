@@ -394,15 +394,34 @@ if (selectedDestination) form.elements.country.value = selectedDestination.count
 
 
 const resultsWindow = document.querySelector("#results-window");
-resultsWindow.querySelectorAll(".results-group").forEach((group) => {
-  const repeat = group.cloneNode(true);
-  repeat.setAttribute("aria-hidden", "true");
-  group.after(repeat);
-});
-document.querySelector("#results-pause").addEventListener("click", (event) => {
-  const paused = resultsWindow.classList.toggle("is-paused");
-  event.currentTarget.setAttribute("aria-pressed", String(paused));
-  event.currentTarget.textContent = paused ? "استئناف الحركة" : "إيقاف الحركة مؤقتًا";
+const resultSlides = [...resultsWindow.querySelectorAll('.results-group li')];
+let centerResult = 0;
+let resultsPaused = false;
+
+function positionResults() {
+  const count = resultSlides.length;
+  const half = Math.floor(count / 2);
+  resultSlides.forEach((slide, index) => {
+    const slot = (index - centerResult + count + half) % count - half;
+    const distance = Math.abs(slot);
+    slide.style.setProperty('--slot', Math.max(-3, Math.min(3, slot)));
+    slide.style.setProperty('--tilt', -Math.sign(slot) * 12 + 'deg');
+    slide.style.setProperty('--scale', [1, .87, .76][distance] ?? .7);
+    slide.style.setProperty('--opacity', [1, .84, .60][distance] ?? 0);
+    slide.style.setProperty('--layer', Math.max(0, 3 - distance));
+  });
+}
+positionResults();
+resultsWindow.classList.add('is-ready');
+setInterval(() => {
+  if (resultsPaused || reducedMotion.matches || document.hidden) return;
+  centerResult = (centerResult + 1) % resultSlides.length;
+  positionResults();
+}, 1000);
+document.querySelector('#results-pause').addEventListener('click', (event) => {
+  resultsPaused = !resultsPaused;
+  event.currentTarget.setAttribute('aria-pressed', String(resultsPaused));
+  event.currentTarget.textContent = resultsPaused ? 'استئناف الحركة' : 'إيقاف الحركة مؤقتًا';
 });
 
 const storyCards = [...document.querySelectorAll(".story-card")];
