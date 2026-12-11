@@ -602,8 +602,17 @@ dialog::backdrop { background: #04162dd9; }
 .destination-page ~ .site-footer [data-reveal] { opacity: 1; }
 
 .student-results { padding: 20px 0 70px; }
+.student-results .section-heading::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--brand-cyan);
+  border-radius: 2px;
+  margin: 16px auto clamp(24px, 3vw, 38px);
+}
 .results-window { overflow: hidden; min-width: 0; }
-.results-track { display: flex; width: max-content; animation: results-scroll 150s linear infinite; }
+.results-track { display: flex; width: max-content; animation: results-scroll 75s linear infinite; }
 .results-group { display: flex; flex: 0 0 auto; width: max-content; margin: 0; padding: 0; list-style: none; }
 .results-group li { flex: 0 0 300px; width: 300px; padding: 0 12px; }
 .results-group img { display: block; width: 276px; aspect-ratio: 2 / 3; height: auto; object-fit: cover; border-radius: 14px; }
